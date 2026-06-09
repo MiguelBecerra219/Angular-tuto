@@ -8,6 +8,6 @@ export const environment = {
     giphyApiKey: 'CMCvsz3JWGlthUxb2axRfgkeOgVptpBu',
 
     // URLS 
-    baseUrl: 'https://api.giphy.com/v1/gifs/trending?api_key='
+    giphyUrl: 'https://api.giphy.com/v1'
 
 }
